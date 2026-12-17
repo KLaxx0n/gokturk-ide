@@ -1,0 +1,48 @@
+{
+  "python": [
+    {
+      "label": "json_oku",
+      "insert": "import json\nveri = json.loads($1)",
+      "kind": "Bulut Şablon",
+      "badge": "☁️",
+      "cloud": true,
+      "detail": "JSON metnini Python sözlüğüne dönüştürür"
+    },
+    {
+      "label": "tarih_saat",
+      "insert": "from datetime import datetime\nsimdi = datetime.now().strftime(\"%d.%m.%Y %H:%M:%S\")\nprint(simdi)",
+      "kind": "Bulut Şablon",
+      "badge": "☁️",
+      "cloud": true,
+      "detail": "Güncel Türkçe tarih ve saati yazdırır"
+    },
+    {
+      "label": "faktoriyel",
+      "insert": "import math\nprint(math.factorial($1))",
+      "kind": "Bulut Şablon",
+      "badge": "☁️",
+      "cloud": true,
+      "detail": "math.factorial(n) ile hızlı faktöriyel hesabı"
+    }
+  ],
+  "java": [
+    {
+      "label": "hashmap",
+      "insert": "java.util.HashMap<String, Integer> harita = new java.util.HashMap<>();",
+      "kind": "Bulut Şablon",
+      "badge": "☁️",
+      "cloud": true,
+      "detail": "Anahtar-Değer HashMap koleksiyonu"
+    }
+  ],
+  "web": [
+    {
+      "label": "grid-cards",
+      "insert": "display: grid;\ngrid-template-columns: repeat(auto-fit, minmax(220px, 1fr));\ngap: 16px;",
+      "kind": "Bulut CSS",
+      "badge": "☁️",
+      "cloud": true,
+      "detail": "Duyarlı (Responsive) CSS Grid kart düzeni"
+    }
+  ]
+}
