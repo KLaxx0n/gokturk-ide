@@ -1,7 +1,7 @@
 {
-  "version": "4.0.1",
+  "version": "4.1.0",
   "releaseDate": "2026-12-22",
   "downloadUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_Setup.exe",
-  "portableUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v4.0.1_Portable.zip",
-  "notes": "• Antivirüs yanlış-pozitif (false-positive) tetikleyen paketleyici katmanı kaldırılarak standart temiz .NET mimarisine geçildi\n• Yönetici izni (UAC) istemeyen hızlı kullanıcı kurulumu (%LOCALAPPDATA%\\Programs\\Gokturk IDE)\n• Tarayıcı indirme engeline takılmayan 0.97 MB Taşınabilir ZIP sürümü eklendi"
+  "portableUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v4.1.0_Portable.zip",
+  "notes": "• Çoklu dosya sekme sistemi eklendi: Python, Java ve Web'de + (veya Ctrl+N) ile birden fazla main.py / dosya açma, çift tıkla sekme adını değiştirme ve otomatik sekme kaydı\n• Sağ tarafta açılıp kapanabilen 📝 Not Defteri (Ctrl+Shift+N) eklendi: çoklu not kartları, otomatik kayıt ve .txt dışa aktarma\n• Konsol ilk satır hizalama düzeltmesi ve gecikmesiz anlık GitHub API güncelleme denetimi"
 }
