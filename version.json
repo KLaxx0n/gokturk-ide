@@ -1,7 +1,7 @@
 {
-  "version": "4.1.1",
+  "version": "5.0.0",
   "releaseDate": "2026-12-22",
   "downloadUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_Setup.exe",
-  "portableUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v4.1.1_Portable.zip",
-  "notes": "• Python ve Java konsolu artık tek tıkla (◨ Sağa Al / ⬓ Aşağı Al) sağ tarafa veya alt tarafa taşınabiliyor ve sürüklenerek boyutlandırılabiliyor\n• Tercih edilen konsol konumu otomatik hatırlanır"
+  "portableUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v5.0.0_Portable.zip",
+  "notes": "• 🔍 Kod İçi Arama ve Değiştirme (Ctrl+F / Ctrl+H)\n• 💡 Türkçe Akıllı Hata Açıklayıcı (Python, Java ve C/C++ hatalarında sade Türkçe açıklama)\n• 📁 Gerçek Proje Klasörü Gezgini (klasör açma ve doğrudan diske kaydetme)\n• ⚙️ C / C++ (GCC/G++) ve 🗄️ Yerleşik SQL (SQLite) Laboratuvarları (toplam 6 dil!)\n• ✨ Kodu Otomatik Düzenle / Formatla (Shift+Alt+F)\n• 🍅 Pomodoro Odaklanma Sayacı ve Günlük Kodlama İstatistikleri\n• 📸 Carbon Tarzı Renkli PNG Kod Kartı Dışa Aktarma"
 }

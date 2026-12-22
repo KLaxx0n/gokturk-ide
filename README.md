@@ -2,19 +2,19 @@
 
 <img src="assets/logo.png" alt="Göktürk IDE Logo" width="128" />
 
-# GÖKTÜRK IDE 2026 — STUDIO v4.1.1
+# GÖKTÜRK IDE 2026 — STUDIO v5.0.0
 
-**Çok Dilli, Ultra Hafif, Renkli Sözdizimli ve Bulut Destekli Modern Masaüstü Kodlama Ortamı**
+**6 Dilli, Ultra Hafif, Renkli Sözdizimli, Proje Gezginli ve Bulut Destekli Modern Masaüstü Kodlama Stüdyosu**
 
-[![Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v4.1.1-2563eb?style=for-the-badge)](https://github.com/KLaxx0n/gokturk-ide)
+[![Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v5.0.0-2563eb?style=for-the-badge)](https://github.com/KLaxx0n/gokturk-ide)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0ea5e9?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/KLaxx0n/gokturk-ide)
-[![Boyut](https://img.shields.io/badge/Ta%C5%9F%C4%B1nabilir%20ZIP-0.98%20MB-10b981?style=for-the-badge)](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v4.1.1_Portable.zip)
-[![Diller](https://img.shields.io/badge/Diller-QBasic%20%7C%20Python%20%7C%20Java%20%7C%20Web-f59e0b?style=for-the-badge)](https://github.com/KLaxx0n/gokturk-ide)
+[![Boyut](https://img.shields.io/badge/Ta%C5%9F%C4%B1nabilir%20ZIP-0.99%20MB-10b981?style=for-the-badge)](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v5.0.0_Portable.zip)
+[![Diller](https://img.shields.io/badge/Diller-QBasic%20%7C%20Python%20%7C%20Java%20%7C%20Web%20%7C%20C%2FC%2B%2B%20%7C%20SQL-f59e0b?style=for-the-badge)](https://github.com/KLaxx0n/gokturk-ide)
 
 <br />
 
-### [📦 Taşınabilir Sürümü İndir — Önerilen (`Gokturk_IDE_v4.1.1_Portable.zip` — 0.98 MB)](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v4.1.1_Portable.zip)
-### [📥 Kurulum Sihirbazını İndir (`Gokturk_IDE_Setup.exe` — 1.62 MB)](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_Setup.exe)
+### [📦 Taşınabilir Sürümü İndir — Önerilen (`Gokturk_IDE_v5.0.0_Portable.zip` — 0.99 MB)](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v5.0.0_Portable.zip)
+### [📥 Kurulum Sihirbazını İndir (`Gokturk_IDE_Setup.exe` — 1.64 MB)](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_Setup.exe)
 
 *Yönetici izni gerektirmez • Otomatik güncelleme desteği • 8 Profesyonel Tema • Sıfır yerel sunucu/port*
 
@@ -32,6 +32,11 @@
 
 ## ✨ Öne Çıkan Özellikler
 
+- **🔍 Arama ve Değiştirme (`Ctrl + F` / `Ctrl + H`):** Eşleşme sayacı, büyük/küçük harf duyarlılığı ve tek/toplu değiştirme.
+- **💡 Türkçe Akıllı Hata Açıklayıcı:** Python, Java ve C/C++ hatalarında konsol altında sade Türkçe açıklama ve çözüm önerisi.
+- **📁 Gerçek Proje Klasörü Gezgini:** Bilgisayardan proje klasörü açma, dosya ağacından doğrudan okuma ve `Ctrl + S` ile diske kaydetme.
+- **✨ Kodu Otomatik Düzenle (`Shift + Alt + F`) & 📸 PNG Kod Kartı:** Tek tuşla kod hizalama ve Carbon tarzı renkli PNG görsel dışa aktarma.
+- **🍅 Pomodoro Sayacı & Günlük İstatistikler:** 25/5 dk odaklanma sayacı, günlük yazılan satır ve oturum süresi takibi.
 - **🗂️ Çoklu Dosya Sekme Sistemi:** Python, Java ve Web editörlerinde `+` (veya `Ctrl + N`) ile aynı anda birden fazla dosya (`main.py`, `odev2.py`, `test.py`...) açabilir, sekme adına çift tıklayarak yeniden adlandırabilirsiniz.
 - **📝 Dahili Not Defteri (`Ctrl + Shift + N`):** Kod yazarken sağ panelde açılan çoklu not kartları ile ders notlarınızı ve algoritma fikirlerinizi otomatik kaydedip `.txt` olarak dışa aktarabilirsiniz.
 - **🎨 8 Profesyonel Tema (Tema Stüdyosu):** *Göktürk Gece (Obsidian)*, *Dracula Pro*, *Tokyo Night*, *Monokai Vivid*, *Cyberpunk 2077*, *Nord Aurora*, *Zümrüt Orman* ve *Aydınlık Kristal* temaları arasında tek tıkla anında geçiş.
@@ -51,13 +56,15 @@
 | **🐍 Python** | Yerel Python 3 Motoru | UTF-8 tam uyumu, canlı karakter akışı, satır içi etkileşimli `input()` terminali |
 | **☕ Java** | Yerel OpenJDK (JDK 8 – 25) | Dinamik `public class` adı algılama, hızlı C1 derleme/çalıştırma ve `Scanner` desteği |
 | **🌐 Web** | Yerleşik Chromium Render | HTML5 / CSS3 / JS canlı önizleme (80 ms), yerleşik **JS Konsolu** ve canlı `cdn:` arama |
+| **⚙️ C / C++** | Yerel MinGW GCC / G++ | `.c` ve `.cpp` otomatik derleyici seçimi, etkileşimli `cin` / `scanf` konsolu ve hata analizi |
+| **🗄️ SQL** | Yerleşik SQLite Motoru | Kurulumsuz tablo oluşturma, `JOIN`, `GROUP BY`, `ORDER BY` ve renkli HTML sonuç tablosu |
 
 ---
 
 ## 🛠️ Kurulum Rehberi
 
 ### Seçenek 1: Taşınabilir Paket (Önerilen — Kurulumsuz)
-1. **[`Gokturk_IDE_v4.1.1_Portable.zip`](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v4.1.1_Portable.zip)** dosyasını indirin ve bir klasöre çıkartın.
+1. **[`Gokturk_IDE_v5.0.0_Portable.zip`](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v5.0.0_Portable.zip)** dosyasını indirin ve bir klasöre çıkartın.
 2. Klasör içindeki **`GokturkIDE.exe`** dosyasına çift tıklayarak hemen kullanmaya başlayın.
 
 ### Seçenek 2: Kurulum Sihirbazı (Masaüstü & Başlat Menüsü Kısayollu)
@@ -79,6 +86,8 @@
 | `F5` | Aktif sekmedeki kodu derle ve çalıştır |
 | `Ctrl + Boşluk` | Akıllı kod tamamlama (IntelliSense) menüsünü aç |
 | `Tab` | Seçili öneriyi, hayalet tamamlamayı veya HTML etiketini tamamla |
+| `Ctrl + F` / `Ctrl + H` | Kod içi arama ve değiştirme çubuğunu aç |
+| `Shift + Alt + F` | Aktif kodu otomatik düzenle (formatla) |
 | `Ctrl + N` | Aktif dilde yeni dosya sekmesi aç (`main2.py`, `Main2.java`, `index2.html`) |
 | `Ctrl + Shift + N` | Sağ paneldeki **📝 Not Defteri** çekmecesini aç / kapat |
 | `Ctrl + S` | Aktif kodu dosyaya kaydet (`.bas`, `.py`, `.java`, `.html`) |
@@ -90,11 +99,11 @@
 ## 🔐 Dosya Doğrulama (SHA-256)
 
 ```text
-Dosya  : Gokturk_IDE_v4.1.1_Portable.zip (0.98 MB)
-SHA256 : 0A97637A0297CD67F0AABE8F0EDDA64D1651761669175050C3326434356647EE
+Dosya  : Gokturk_IDE_v5.0.0_Portable.zip (0.99 MB)
+SHA256 : D9591EDE366F30205F107863D016DE8C5D7D333B409ED390C529C2743719ED20
 
-Dosya  : Gokturk_IDE_Setup.exe (1.62 MB)
-SHA256 : 0143425F222B467FA582768643C300749EDA4489F6B6836C96CA68F14E0A563C
+Dosya  : Gokturk_IDE_Setup.exe (1.64 MB)
+SHA256 : 5A80E24EB762E66F4309C3A2EDC5D97A52251D4BB33DA00E0ECB096476C926C8
 ```
 
 ---
