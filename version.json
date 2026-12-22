@@ -1,7 +1,7 @@
 {
-  "version": "5.0.0",
+  "version": "5.0.1",
   "releaseDate": "2026-12-22",
   "downloadUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_Setup.exe",
-  "portableUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v5.0.0_Portable.zip",
-  "notes": "• 🔍 Kod İçi Arama ve Değiştirme (Ctrl+F / Ctrl+H)\n• 💡 Türkçe Akıllı Hata Açıklayıcı (Python, Java ve C/C++ hatalarında sade Türkçe açıklama)\n• 📁 Gerçek Proje Klasörü Gezgini (klasör açma ve doğrudan diske kaydetme)\n• ⚙️ C / C++ (GCC/G++) ve 🗄️ Yerleşik SQL (SQLite) Laboratuvarları (toplam 6 dil!)\n• ✨ Kodu Otomatik Düzenle / Formatla (Shift+Alt+F)\n• 🍅 Pomodoro Odaklanma Sayacı ve Günlük Kodlama İstatistikleri\n• 📸 Carbon Tarzı Renkli PNG Kod Kartı Dışa Aktarma"
+  "portableUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v5.0.1_Portable.zip",
+  "notes": "• Üst komut çubuğu sadeleştirildi (yalnızca Çalıştır, Durdur, Aç, Kaydet)\n• Editöre özel araçlar (🔍 Bul, ✨ Düzenle, 📸 Kart, 🧹 Temizle, A-/A+) doğrudan editör başlık çubuğuna düzenli biçimde yerleştirildi\n• Sağ konsol başlık yüksekliği editör başlığıyla birebir hizalandı (34px) ve Aydınlık Kristal temada konsol buton kontrastı iyileştirildi\n• Sol etkinlik çubuğu ayırıcı çizgi ile dengelendi"
 }
