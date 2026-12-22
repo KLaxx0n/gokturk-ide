@@ -1,7 +1,7 @@
 {
-  "version": "5.0.1",
+  "version": "6.0.0",
   "releaseDate": "2026-12-22",
-  "downloadUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/v5.0.1/Gokturk_IDE_Setup.exe",
-  "portableUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/v5.0.1/Gokturk_IDE_v5.0.1_Portable.zip",
-  "notes": "• Üst komut çubuğu sadeleştirildi (yalnızca Çalıştır, Durdur, Aç, Kaydet)\n• Editöre özel araçlar (🔍 Bul, ✨ Düzenle, 📸 Kart, 🧹 Temizle, A-/A+) doğrudan editör başlık çubuğuna düzenli biçimde yerleştirildi\n• Sağ konsol başlık yüksekliği editör başlığıyla birebir hizalandı (34px) ve Aydınlık Kristal temada konsol buton kontrastı iyileştirildi\n• Sol etkinlik çubuğu ayırıcı çizgi ile dengelendi"
+  "downloadUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/v6.0.0/Gokturk_IDE_Setup.exe",
+  "portableUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/v6.0.0/Gokturk_IDE_v6.0.0_Portable.zip",
+  "notes": "• ⚡ Komut Paleti (Ctrl+Shift+P): Tüm dil, tema ve araçlara klavyeden anında erişim\n• 📦 Dahili Python Paket Yöneticisi (pip): Tek tıkla kütüphane kurma, kaldırma ve listeleme\n• 🗺️ Canlı Kod Haritası (Minimap) ve aktif satır vurgusu\n• 🧪 Kod Karşılaştırıcı (Diff Viewer): Sekmeler arası satır bazlı karşılaştırma\n• 🧰 Geliştirici Araç Kutusu: JSON biçimlendirici, canlı Regex testi, HEX/RGB/HSL Renk Seçici, Base64 & SHA-256\n• 💾 Tek Dosya Çalışma Alanı Yedeği (.gokturk) ve 🎯 Özel Kullanıcı Snippet Yöneticisi"
 }
