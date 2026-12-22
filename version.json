@@ -1,7 +1,7 @@
 {
-  "version": "6.0.0",
+  "version": "6.1.0",
   "releaseDate": "2026-12-22",
-  "downloadUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/v6.0.0/Gokturk_IDE_Setup.exe",
-  "portableUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/v6.0.0/Gokturk_IDE_v6.0.0_Portable.zip",
-  "notes": "• ⚡ Komut Paleti (Ctrl+Shift+P): Tüm dil, tema ve araçlara klavyeden anında erişim\n• 📦 Dahili Python Paket Yöneticisi (pip): Tek tıkla kütüphane kurma, kaldırma ve listeleme\n• 🗺️ Canlı Kod Haritası (Minimap) ve aktif satır vurgusu\n• 🧪 Kod Karşılaştırıcı (Diff Viewer): Sekmeler arası satır bazlı karşılaştırma\n• 🧰 Geliştirici Araç Kutusu: JSON biçimlendirici, canlı Regex testi, HEX/RGB/HSL Renk Seçici, Base64 & SHA-256\n• 💾 Tek Dosya Çalışma Alanı Yedeği (.gokturk) ve 🎯 Özel Kullanıcı Snippet Yöneticisi"
+  "downloadUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/v6.1.0/Gokturk_IDE_Setup.exe",
+  "portableUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/v6.1.0/Gokturk_IDE_v6.1.0_Portable.zip",
+  "notes": "• ⚙️ Ayarlar Merkezi (Ctrl+,): Editör yazı tipi seçici (Cascadia Code, Consolas, JetBrains Mono, Fira Code, Courier New, Lucida Console) ve canlı kod önizlemesi\n• 📏 Yazı boyutu ve satır aralığı kaydırıcıları, 2/4 boşluk Tab genişliği ayarı\n• ↩️ Uzun satır kaydırma (Word Wrap), otomatik parantez/tırnak kapatma, Minimap ve aktif satır vurgusu anahtarları\n• 💾 Proje dosyaları için otomatik disk kaydı (5 / 15 / 30 sn) ve tek tıkla varsayılanlara sıfırlama"
 }
