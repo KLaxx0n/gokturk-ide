@@ -1,6 +1,7 @@
 {
-  "version": "4.0.0",
-  "releaseDate": "2026-12-17",
+  "version": "4.0.1",
+  "releaseDate": "2026-12-22",
   "downloadUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_Setup.exe",
-  "notes": "• Yeni yan panelli Göktürk Studio v4.0 arayüzü ve hazır kod şablonları çekmecesi\n• 8 profesyonel tema (Göktürk Gece, Dracula Pro, Tokyo Night, Monokai Vivid, Cyberpunk 2077, Nord Aurora, Zümrüt Orman, Aydınlık Kristal)\n• VS Code tarzı gerçek zamanlı renkli sözdizimi vurgulama (print, if, elif, def, dizgeler, yorumlar)\n• Çevrimiçi Akıllı Otomatik Doldurma (açılır öneri menüsü, satır içi hayalet tamamlama ve canlı CDNJS paket arama)\n• GitHub tabanlı otomatik güncelleme merkezi (--silent-update)\n• Dinamik Java sınıf adı algılama, QBasic Aç/Temizle köprüsü ve Web JS Konsolu"
+  "portableUrl": "https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v4.0.1_Portable.zip",
+  "notes": "• Antivirüs yanlış-pozitif (false-positive) tetikleyen paketleyici katmanı kaldırılarak standart temiz .NET mimarisine geçildi\n• Yönetici izni (UAC) istemeyen hızlı kullanıcı kurulumu (%LOCALAPPDATA%\\Programs\\Gokturk IDE)\n• Tarayıcı indirme engeline takılmayan 0.97 MB Taşınabilir ZIP sürümü eklendi"
 }
