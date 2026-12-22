@@ -2,18 +2,18 @@
 
 <img src="assets/logo.png" alt="Göktürk IDE Logo" width="128" />
 
-# GÖKTÜRK IDE 2026 — STUDIO v4.1.0
+# GÖKTÜRK IDE 2026 — STUDIO v4.1.1
 
 **Çok Dilli, Ultra Hafif, Renkli Sözdizimli ve Bulut Destekli Modern Masaüstü Kodlama Ortamı**
 
-[![Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v4.1.0-2563eb?style=for-the-badge)](https://github.com/KLaxx0n/gokturk-ide)
+[![Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v4.1.1-2563eb?style=for-the-badge)](https://github.com/KLaxx0n/gokturk-ide)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011-0ea5e9?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/KLaxx0n/gokturk-ide)
-[![Boyut](https://img.shields.io/badge/Ta%C5%9F%C4%B1nabilir%20ZIP-0.98%20MB-10b981?style=for-the-badge)](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v4.1.0_Portable.zip)
+[![Boyut](https://img.shields.io/badge/Ta%C5%9F%C4%B1nabilir%20ZIP-0.98%20MB-10b981?style=for-the-badge)](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v4.1.1_Portable.zip)
 [![Diller](https://img.shields.io/badge/Diller-QBasic%20%7C%20Python%20%7C%20Java%20%7C%20Web-f59e0b?style=for-the-badge)](https://github.com/KLaxx0n/gokturk-ide)
 
 <br />
 
-### [📦 Taşınabilir Sürümü İndir — Önerilen (`Gokturk_IDE_v4.1.0_Portable.zip` — 0.98 MB)](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v4.1.0_Portable.zip)
+### [📦 Taşınabilir Sürümü İndir — Önerilen (`Gokturk_IDE_v4.1.1_Portable.zip` — 0.98 MB)](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v4.1.1_Portable.zip)
 ### [📥 Kurulum Sihirbazını İndir (`Gokturk_IDE_Setup.exe` — 1.62 MB)](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_Setup.exe)
 
 *Yönetici izni gerektirmez • Otomatik güncelleme desteği • 8 Profesyonel Tema • Sıfır yerel sunucu/port*
@@ -57,7 +57,7 @@
 ## 🛠️ Kurulum Rehberi
 
 ### Seçenek 1: Taşınabilir Paket (Önerilen — Kurulumsuz)
-1. **[`Gokturk_IDE_v4.1.0_Portable.zip`](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v4.1.0_Portable.zip)** dosyasını indirin ve bir klasöre çıkartın.
+1. **[`Gokturk_IDE_v4.1.1_Portable.zip`](https://github.com/KLaxx0n/gokturk-ide/raw/main/Gokturk_IDE_v4.1.1_Portable.zip)** dosyasını indirin ve bir klasöre çıkartın.
 2. Klasör içindeki **`GokturkIDE.exe`** dosyasına çift tıklayarak hemen kullanmaya başlayın.
 
 ### Seçenek 2: Kurulum Sihirbazı (Masaüstü & Başlat Menüsü Kısayollu)
@@ -90,11 +90,11 @@
 ## 🔐 Dosya Doğrulama (SHA-256)
 
 ```text
-Dosya  : Gokturk_IDE_v4.1.0_Portable.zip (0.98 MB)
-SHA256 : FFA0F9103A8F291A72554B87E350CB4AE6EE5800F5E9FC21D71A58498676CB66
+Dosya  : Gokturk_IDE_v4.1.1_Portable.zip (0.98 MB)
+SHA256 : 0A97637A0297CD67F0AABE8F0EDDA64D1651761669175050C3326434356647EE
 
 Dosya  : Gokturk_IDE_Setup.exe (1.62 MB)
-SHA256 : F7E484F45EF39C9DF238F23F30A5FD251AC5126C929F792616647F66BE276DAE
+SHA256 : 0143425F222B467FA582768643C300749EDA4489F6B6836C96CA68F14E0A563C
 ```
 
 ---
